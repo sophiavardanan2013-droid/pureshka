@@ -1,0 +1,82 @@
+  body {
+      font-family: Arial, sans-serif;
+      background: #ffffff;
+      margin: 0;
+      padding: 20px;
+    }
+
+    .container {
+      max-width: 600px;
+      margin: auto;
+      background: #ffffff;
+      padding: 20px;
+      border-radius: 10px;
+    }
+
+    h1 {
+      text-align: center;
+      font-size:100px;
+      color: #000000;
+    }
+
+    textarea {
+      width: 96%;
+      height: 80px;
+      padding: 10px;
+      margin-bottom: 10px;
+    }
+
+    button {
+      width: 100%;
+      padding: 10px;
+      background: #6fd4ac;
+      color: white;
+      border: none;
+      cursor: pointer;
+      border-radius: 5px;
+    }
+
+    .note {
+      background: #ecca9f;
+      padding: 10px;
+      margin-top: 10px;
+      border-radius: 5px;
+      display: flex;
+      justify-content: space-between;
+      
+    }
+
+    .delete {
+      background: rgb(222, 115, 115);
+      color: white;
+      border: none;
+      padding: 5px;
+      cursor: pointer;
+      width: 50px;
+      height: 30px;
+      border: solid rgb(200, 81, 81) 5px ;
+    }
+
+    .note {
+      word-wrap: break-word;
+      overflow-wrap: break-word;
+      
+      padding: 10px;
+      border-bottom: 1px solid #ccc;
+
+    }
+
+    .note span {
+      display: inline-block;
+      max-width: 100%;
+    }
+
+.note small {
+    font-size: 0.75rem;
+    margin-top: 5px;
+}
+
+.note small {
+    font-size: 0.75rem;
+    margin-top: 5px;
+}
